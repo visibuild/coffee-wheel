@@ -27,7 +27,7 @@
     "pngjs": "^7.0.0",
     "react": "19.3.0",
     "react-dom": "19.3.0",
-    "ws": "^8.22.0"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "^4",
